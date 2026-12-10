@@ -3,36 +3,39 @@
 # Hi, I'm Dico <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
 
 <!-- Typing Effect -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Building+intelligent+tools+with+AI+%F0%9F%A4%96;Turning+ideas+into+scalable+products+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Building+H.OS+%E2%80%94+AI+that+runs+hotels+%F0%9F%8F%A8;CTO+%40+T%C3%A9vo+%C2%B7+AI+Innovation+%40+Jin+Jiang;Turning+LLMs+into+products+people+actually+use+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <!-- Social Badges -->
 <p>
-  <a href="mailto:niyas_hafis@yahoo.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:lichudikang@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/LiChudikang"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=LiChudikang&color=3B82F6&style=for-the-badge&label=VISITORS"/>
+  <img src="https://komarev.com/ghpvc/?username=LiChudikang&color=58A6FF&style=for-the-badge&label=VISITORS"/>
 </p>
 
 </div>
 
 ## `> whoami`
 
-CS student passionate about building **AI-powered tools** that solve real-world problems. I work across the full stack — from LLM orchestration and API integrations to frontend interfaces and mini-program development.
+CUHK Shenzhen CSE '26. I build **AI systems that do real work** — hotel operations, market research, and full-stack products. Currently AI Innovation Management Trainee at Jin Jiang Hotels and CTO of Tévo Intelligence.
 
 ```yaml
-Location:  China
-Education: Computer Science
-Focus:     AI Agents, Full-Stack Development, LLM Applications
-Status:    Open to internship & full-time opportunities
+Location:  Shenzhen, China
+Education: BEng Computer Science, CUHK Shenzhen (2022–2026)
+Work:      AI Innovation Management Trainee @ Jin Jiang Hotels
+           CTO @ Tévo Intelligence
+Focus:     AI Agents, LLM Applications, Full-Stack Development
+Status:    Applying for MSc in CS / AI in Hong Kong
 ```
 
 <details>
 <summary><b>What I'm working on</b></summary>
 <br>
 
-- Building AI-driven market research agents with multi-platform data collection
-- Working with Claude API, LLM orchestration, RAG pipelines
-- Learning distributed systems, prompt engineering, system design
-- Side projects: WeChat mini-programs, SaaS tools, chat applications
+- **H.OS** — hotel-operations AI system (sole developer), piloting at a Wyndham Garden hotel in Shenzhen: pricing recommendations, task dispatch, owner Q&A — AI advises, humans decide
+- **JinKun** — AI points dashboard and performance systems for 100,000+ frontline staff at Jin Jiang Hotels
+- **Hotel-investment assistant** — RAG system over 5,700+ documents for a paying client, 130+ users
+- **Tea-drink ordering agent** — conversational ordering system, CSC4100 NLP final project
+- **Market research agents** — multi-platform data collection with LLM-driven semantic analysis
 
 </details>
 
@@ -103,10 +106,13 @@ Status:    Open to internship & full-time opportunities
 
 ---
 
-## Featured Project
+## Featured Projects
 
 <a href="https://github.com/LiChudikang/tevo-research-agent">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=LiChudikang&repo=tevo-research-agent&theme=default&hide_border=true&border_radius=12" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=LiChudikang&repo=tevo-research-agent&theme=tokyonight&hide_border=true&border_radius=12" />
+</a>
+<a href="https://github.com/LiChudikang/csc4240-hk-federated-dataspace">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=LiChudikang&repo=csc4240-hk-federated-dataspace&theme=tokyonight&hide_border=true&border_radius=12" />
 </a>
 
 <br/><br/>
@@ -121,17 +127,17 @@ Status:    Open to internship & full-time opportunities
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=LiChudikang&show_icons=true&theme=default&hide_border=true&border_radius=12&count_private=true&include_all_commits=true&rank_icon=github"/>
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=LiChudikang&theme=default&hide_border=true&border_radius=12"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=LiChudikang&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true&include_all_commits=true&rank_icon=github"/>
+<img height="180" src="https://streak-stats.demolab.com/?user=LiChudikang&theme=tokyonight&hide_border=true&border_radius=12"/>
 
 <br/><br/>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LiChudikang&layout=compact&theme=default&hide_border=true&border_radius=12&langs_count=8"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LiChudikang&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8"/>
 
 </div>
 
 <!-- Activity Graph -->
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LiChudikang&theme=minimal&hide_border=true&area=true&custom_title=Contribution%20Activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LiChudikang&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity"/>
 
 ---
 
