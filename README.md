@@ -109,10 +109,10 @@ Status:    Applying for MSc in CS / AI in Hong Kong
 ## Featured Projects
 
 <a href="https://github.com/LiChudikang/tevo-research-agent">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=LiChudikang&repo=tevo-research-agent&theme=tokyonight&hide_border=true&border_radius=12" />
+  <img align="center" src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=LiChudikang&repo=tevo-research-agent&theme=tokyonight&hide_border=true&border_radius=12" />
 </a>
 <a href="https://github.com/LiChudikang/csc4240-hk-federated-dataspace">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=LiChudikang&repo=csc4240-hk-federated-dataspace&theme=tokyonight&hide_border=true&border_radius=12" />
+  <img align="center" src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=LiChudikang&repo=csc4240-hk-federated-dataspace&theme=tokyonight&hide_border=true&border_radius=12" />
 </a>
 
 <br/><br/>
@@ -127,17 +127,14 @@ Status:    Applying for MSc in CS / AI in Hong Kong
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=LiChudikang&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true&include_all_commits=true&rank_icon=github"/>
+<img height="180" src="https://github-readme-stats-salesp07.vercel.app/api?username=LiChudikang&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true&include_all_commits=true&rank_icon=github"/>
 <img height="180" src="https://streak-stats.demolab.com/?user=LiChudikang&theme=tokyonight&hide_border=true&border_radius=12"/>
 
 <br/><br/>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LiChudikang&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8"/>
+<img height="160" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=LiChudikang&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8"/>
 
 </div>
-
-<!-- Activity Graph -->
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LiChudikang&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity"/>
 
 ---
 
