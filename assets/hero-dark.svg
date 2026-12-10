@@ -1,0 +1,80 @@
+<svg width="880" height="224" viewBox="0 0 880 224" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="880" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 44) rotate(135) scale(340 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#30363D" fill-opacity="0.65"/>
+    </pattern>
+    <linearGradient id="accent-line-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .dot-pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .cursor-blink { animation: blink 1.1s step-end infinite; }
+  </style>
+
+  <!-- Card Background -->
+  <rect x="0.5" y="0.5" width="879" height="223" rx="16" fill="url(#bg-dark)" stroke="#21262D"/>
+  <rect x="1" y="1" width="878" height="222" rx="15.5" fill="url(#grid-dark)"/>
+  <rect x="1" y="1" width="878" height="222" rx="15.5" fill="url(#glow-dark)"/>
+
+  <!-- Top Accent Hairline -->
+  <rect x="36" y="0.5" width="120" height="2" rx="1" fill="url(#accent-line-dark)"/>
+
+  <!-- Status Pill -->
+  <rect x="36" y="28" width="372" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
+  <circle cx="50" cy="40" r="3.5" fill="#3FB950" class="dot-pulse"/>
+  <text x="62" y="44" fill="#8B949E" font-size="11" font-weight="500" letter-spacing="0.4" class="mono">APPLYING FOR HK MSc (CS/AI) · OPEN TO COLLAB</text>
+
+  <!-- Name & Handle -->
+  <text x="36" y="96" fill="#F0F6FC" font-size="38" font-weight="700" letter-spacing="-0.8" class="sans">Dico</text>
+  <text x="132" y="95" fill="#8B949E" font-size="17" font-weight="400" class="sans">Chudikang Li</text>
+  <text x="248" y="95" fill="#58A6FF" font-size="14" font-weight="500" class="mono">@LiChudikang</text>
+
+  <!-- Tagline -->
+  <text x="36" y="128" fill="#C9D1D9" font-size="16" font-weight="400" class="sans">Building production AI systems that do real work — from hotel operations to research agents.</text>
+
+  <!-- Role Chips -->
+  <g transform="translate(36, 156)">
+    <rect x="0" y="0" width="188" height="32" rx="8" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="20" fill="#E6EDF3" font-size="12" font-weight="500" class="sans">CUHK-Shenzhen CSE '26</text>
+
+    <rect x="200" y="0" width="236" height="32" rx="8" fill="#161B22" stroke="#30363D"/>
+    <text x="214" y="20" fill="#E6EDF3" font-size="12" font-weight="500" class="sans">AI Innovation @ Jin Jiang Hotels</text>
+
+    <rect x="448" y="0" width="194" height="32" rx="8" fill="#161B22" stroke="#30363D"/>
+    <text x="462" y="20" fill="#E6EDF3" font-size="12" font-weight="500" class="sans">CTO @ Tévo Intelligence</text>
+  </g>
+
+  <!-- Minimalist Right-Side Terminal Accent -->
+  <g transform="translate(652, 30)">
+    <rect x="0" y="0" width="192" height="74" rx="10" fill="#0D1117" fill-opacity="0.82" stroke="#30363D"/>
+    <circle cx="14" cy="14" r="3" fill="#484F58"/>
+    <circle cx="25" cy="14" r="3" fill="#484F58"/>
+    <circle cx="36" cy="14" r="3" fill="#484F58"/>
+    <text x="14" y="38" fill="#58A6FF" font-size="11" class="mono">$ focus --now</text>
+    <text x="14" y="56" fill="#C9D1D9" font-size="11" class="mono">Agents · RAG · Systems</text>
+    <rect x="166" y="47" width="6" height="11" fill="#38BDF8" class="cursor-blink"/>
+  </g>
+</svg>
