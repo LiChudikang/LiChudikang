@@ -71,19 +71,16 @@
       50%, 100% { opacity: 0; }
     }
     @keyframes fadeLine1 {
-      0%, 6% { opacity: 0; transform: translateY(4px); }
-      12%, 94% { opacity: 1; transform: translateY(0); }
-      100% { opacity: 0; }
+      0% { opacity: 0; transform: translateY(4px); }
+      100% { opacity: 1; transform: translateY(0); }
     }
     @keyframes fadeLine2 {
-      0%, 24% { opacity: 0; transform: translateY(4px); }
-      32%, 94% { opacity: 1; transform: translateY(0); }
-      100% { opacity: 0; }
+      0%, 35% { opacity: 0; transform: translateY(4px); }
+      100% { opacity: 1; transform: translateY(0); }
     }
     @keyframes fadeLine3 {
-      0%, 46% { opacity: 0; transform: translateY(4px); }
-      54%, 94% { opacity: 1; transform: translateY(0); }
-      100% { opacity: 0; }
+      0%, 65% { opacity: 0; transform: translateY(4px); }
+      100% { opacity: 1; transform: translateY(0); }
     }
 
     .orb-a { animation: drift1 11s ease-in-out infinite; }
@@ -93,9 +90,9 @@
     .edge-flow-slow { stroke-dasharray: 4 12; animation: flowRev 3.2s linear infinite; }
     .dot-live { animation: statusPulse 2s ease-in-out infinite; }
     .cursor { animation: blink 1s step-end infinite; }
-    .term-1 { animation: fadeLine1 9s ease-in-out infinite; }
-    .term-2 { animation: fadeLine2 9s ease-in-out infinite; }
-    .term-3 { animation: fadeLine3 9s ease-in-out infinite; }
+    .term-1 { animation: fadeLine1 0.5s ease-out forwards; }
+    .term-2 { animation: fadeLine2 1.0s ease-out forwards; }
+    .term-3 { animation: fadeLine3 1.5s ease-out forwards; }
   </style>
 
   <g clip-path="url(#card-clip-light)">

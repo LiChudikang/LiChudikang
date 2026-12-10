@@ -8,10 +8,7 @@
   <br/>
 
   <p>
-    <a href="mailto:lichudikang@gmail.com">
-      <img src="https://img.shields.io/badge/Email-lichudikang%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <!-- Replace with your live portfolio URL once launched -->
+    <a href="mailto:lichudikang@gmail.com"><img src="https://img.shields.io/badge/Email-lichudikang%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
     <img src="https://img.shields.io/badge/Personal_Site-Building-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Personal Site Building" />
     <img src="https://img.shields.io/badge/Location-Shenzhen%2C_China-334155?style=flat-square" alt="Location" />
   </p>
