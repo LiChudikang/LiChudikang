@@ -1,0 +1,19 @@
+<svg width="880" height="10" viewBox="0 0 880 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="div-beam-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.85"/>
+      <stop offset="80%" stop-color="#7C3AED" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="div-clip-l"><rect width="880" height="10"/></clipPath>
+  </defs>
+  <style>
+    @keyframes slide { 0% { transform: translateX(-200px); } 100% { transform: translateX(920px); } }
+    .comet { animation: slide 5.5s linear infinite; }
+  </style>
+  <g clip-path="url(#div-clip-l)">
+    <rect y="4.5" width="880" height="1" fill="#E2E8F0"/>
+    <rect y="4" width="200" height="2" rx="1" fill="url(#div-beam-light)" class="comet"/>
+  </g>
+</svg>
