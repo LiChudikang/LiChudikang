@@ -19,7 +19,7 @@
 
 ## About
 
-I'm **Chudikang Li (Dico)**, a BEng Computer Science senior at **The Chinese University of Hong Kong, Shenzhen (CUHK-SZ, '26)**. I bridge applied AI research and real-world software engineering — designing agentic workflows, retrieval systems, and full-stack products that operate in production environments.
+I'm **Chudikang Li (Dico)**, a BEng Computer Science graduate from **The Chinese University of Hong Kong, Shenzhen (CUHK-SZ, '26)**. I bridge applied AI research and real-world software engineering — designing agentic workflows, retrieval systems, and full-stack products that operate in production environments.
 
 - **Industry** — AI Innovation Management Trainee at **Jin Jiang Hotels** & CTO at **Tévo Intelligence**
 - **Academic Focus** — AI Agents, LLM Systems, Retrieval-Augmented Generation, Distributed Data Spaces
