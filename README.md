@@ -1,197 +1,74 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="Dico — Chudikang Li" src="./assets/hero-dark.svg" width="100%">
-  </picture>
+  <img src="./assets/hero.svg" alt="Dico — Chudikang Li · AI Systems Engineer" width="100%" />
 
-  <br/>
+  <br/><br/>
 
-  <p>
-    <a href="mailto:lichudikang@gmail.com"><img src="https://img.shields.io/badge/Email-lichudikang%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-    <img src="https://img.shields.io/badge/Personal_Site-Building-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Personal Site Building" />
-    <img src="https://img.shields.io/badge/Location-Shenzhen%2C_China-334155?style=flat-square" alt="Location" />
-  </p>
-</div>
-
-## About
-
-I'm **Chudikang Li (Dico)**, a BEng Computer Science graduate from **The Chinese University of Hong Kong, Shenzhen (CUHK-SZ, '26)**. I bridge applied AI research and real-world software engineering — designing agentic workflows, deterministic guardrails, retrieval systems, and full-stack products that run in production.
-
-- **Industry** — AI Innovation Management Trainee at **Jin Jiang Hotels** & CTO at **Tévo Intelligence**
-- **Focus** — AI Agents, Grounded LLM Systems, Retrieval-Augmented Generation, Distributed Data Spaces
-- **Next Step** — Applying for **MSc in CS / AI in Hong Kong** · Currently building my personal website
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg">
-    <img alt="Production Impact Metrics" src="./assets/metrics-dark.svg" width="100%">
-  </picture>
+  <a href="mailto:lichudikang@gmail.com"><img src="https://img.shields.io/badge/Email-lichudikang%40gmail.com-0A0F1C?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=05070F" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Shenzhen-0A0F1C?style=for-the-badge&logo=googlemaps&logoColor=A855F7&labelColor=05070F" alt="Shenzhen" />
+  <img src="https://img.shields.io/badge/Site-Building-0A0F1C?style=for-the-badge&logo=vercel&logoColor=EC4899&labelColor=05070F" alt="Personal site building" />
+  <img src="https://komarev.com/ghpvc/?username=LiChudikang&style=for-the-badge&color=0A0F1C&labelColor=05070F&label=Profile+Views" alt="Profile views" />
 </div>
 
 <br/>
 
+> **Chudikang Li (Dico)** — BEng CS, **CUHK-Shenzhen '26**. I bridge applied AI research and real-world engineering: agentic workflows, deterministic guardrails, retrieval systems, and full-stack products that run in production.
+>
+> 🏨 AI Innovation Trainee @ **Jin Jiang Hotels** &nbsp;·&nbsp; 🚀 CTO @ **Tévo Intelligence** &nbsp;·&nbsp; 🎓 Applying for **MSc CS / AI in Hong Kong**
+
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-    <img alt="" src="./assets/divider-dark.svg" width="100%">
-  </picture>
+  <img src="./assets/metrics.svg" alt="100K+ staff served · 5,700+ docs in production RAG · H.OS live pilot · 4 open-source repos" width="100%" />
 </div>
 
-## Open Source & Academic Work
+<br/>
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <h4><a href="https://github.com/LiChudikang/grounded-guard">grounded-guard</a></h4>
-      <p><sub>Open Source · Zero-Dependency LLM Numeric Hallucination Verifier</sub></p>
-      <p>Enforces a strict post-generation contract: every number in an LLM reply must trace back to the serialized fact block (handling thousands separators, 0..1 ratio-to-percentage rounding, and retry/fallback hooks). Distilled from H.OS production lessons.</p>
-      <code>Python</code> <code>Zero-Deps</code> <code>LLM Guardrails</code> <code>Pytest CI</code>
-    </td>
-    <td valign="top" width="50%">
-      <h4><a href="https://github.com/LiChudikang/agent-trace-kit">agent-trace-kit</a></h4>
-      <p><sub>Open Source · Lightweight AI Agent Observability &amp; Telemetry</sub></p>
-      <p>Framework-agnostic turn/tool-call tracer with bounded LRU session memory, automatic payload truncation, checkpoint-sanitization counters, and a zero-crash <code>@observe_tool</code> Prometheus decorator.</p>
-      <code>Python</code> <code>Observability</code> <code>LangGraph</code> <code>Prometheus</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h4><a href="https://github.com/LiChudikang/tevo-research-agent">tevo-research-agent</a></h4>
-      <p><sub>Open Source · Multi-Platform Market Research Agent</sub></p>
-      <p>Autonomous agentic loop that collects signals across <b>7 platforms</b> (Google Trends, YouTube, TikTok, Instagram, Twitter, Google Places, Jina Reader), runs LLM semantic analysis (Claude / MiniMax / OpenRouter), and renders structured PDF reports with Certainty Scores.</p>
-      <code>Python</code> <code>Claude API</code> <code>Supabase</code> <code>WeasyPrint</code>
-    </td>
-    <td valign="top" width="50%">
-      <h4><a href="https://github.com/LiChudikang/csc4240-hk-federated-dataspace">csc4240-hk-federated-dataspace</a></h4>
-      <p><sub>CUHK-SZ CSC4240 Final Project · Prof. George Polyzos</sub></p>
-      <p>Federated Hong Kong transport dataspace built on <b>Eclipse Dataspace Components (EDC)</b> with custom Java ODRL policies, DCP verifiable credentials, Kubernetes/Terraform deployment, and S3-push transfers over live <code>data.etabus.gov.hk</code> data. (<a href="https://github.com/LiChudikang/csc4240-hk-federated-dataspace/blob/main/final/report/report.pdf">Technical Report PDF</a>)</p>
-      <code>Java</code> <code>EDC / ODRL</code> <code>Kubernetes</code> <code>Terraform</code>
-    </td>
-  </tr>
-</table>
+<img src="./assets/section-oss.svg" alt="01 · Open Source & Research" width="100%" />
+
+<p align="center">
+  <a href="https://github.com/LiChudikang/grounded-guard"><img src="./assets/card-grounded-guard.svg" alt="grounded-guard — zero-dependency numeric hallucination verifier for LLM outputs" width="49%" /></a>
+  <a href="https://github.com/LiChudikang/agent-trace-kit"><img src="./assets/card-agent-trace-kit.svg" alt="agent-trace-kit — lightweight agent observability and Prometheus telemetry" width="49%" /></a>
+  <a href="https://github.com/LiChudikang/tevo-research-agent"><img src="./assets/card-tevo-research-agent.svg" alt="tevo-research-agent — multi-platform market research agent" width="49%" /></a>
+  <a href="https://github.com/LiChudikang/csc4240-hk-federated-dataspace"><img src="./assets/card-csc4240-hk-federated-dataspace.svg" alt="HK Federated Dataspace — Eclipse EDC transport dataspace (CSC4240)" width="49%" /></a>
+</p>
+
+<img src="./assets/section-prod.svg" alt="02 · Production AI Systems" width="100%" />
+
+<p align="center">
+  <img src="./assets/card-hos.svg" alt="H.OS — hotel operations AI, live pilot at Wyndham Garden Shenzhen" width="49%" />
+  <img src="./assets/card-jinkun.svg" alt="JinKun — AI performance suite for 100,000+ Jin Jiang frontline staff" width="49%" />
+  <img src="./assets/card-rag.svg" alt="Hotel Investment RAG — 5,700+ documents, 130+ paying users" width="49%" />
+  <img src="./assets/card-tea-agent.svg" alt="Tea-drink ordering agent — LangGraph voice multi-turn ordering" width="49%" />
+</p>
+
+<img src="./assets/section-stack.svg" alt="03 · Tech Stack" width="100%" />
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-    <img alt="" src="./assets/divider-dark.svg" width="100%">
-  </picture>
-</div>
-
-## Production AI Systems
-
-Systems built and deployed for real commercial operations *(private / enterprise repositories)*:
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <h4>H.OS — Hotel Operations AI</h4>
-      <p><sub>Sole Developer · Live Pilot @ Wyndham Garden Shenzhen</sub></p>
-      <p>End-to-end hotel operations AI covering dynamic pricing recommendations, automated task dispatch, and grounded owner Q&amp;A under a human-in-the-loop architecture — <i>AI advises, humans decide</i>.</p>
-      <code>Python</code> <code>FastAPI</code> <code>Pydantic AI</code> <code>React</code>
-    </td>
-    <td valign="top" width="50%">
-      <h4>JinKun — Enterprise AI Performance Suite</h4>
-      <p><sub>Jin Jiang Hotels · 100,000+ Frontline Staff</sub></p>
-      <p>AI-assisted points dashboard and regional performance accounting systems deployed across Jin Jiang Hotels' frontline operations.</p>
-      <code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>SQLite</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h4>Hotel Investment RAG Assistant</h4>
-      <p><sub>Commercial Deployment · 130+ Paying Users</sub></p>
-      <p>Domain-specific Retrieval-Augmented Generation assistant indexing <b>5,700+ investment and hospitality documents</b> with deterministic financial calculation and LLM prose synthesis.</p>
-      <code>Python</code> <code>RAGFlow</code> <code>Vector Search</code> <code>Mini Program</code>
-    </td>
-    <td valign="top" width="50%">
-      <h4>Conversational Tea-Drink Ordering Agent</h4>
-      <p><sub>CUHK-SZ CSC4100 NLP Final Project (Grade: A) · Tévo</sub></p>
-      <p>Full-stack multi-turn conversational ordering system built with LangGraph, voice STT/TTS, tool-calling state management, and real-time kitchen/admin dashboards.</p>
-      <code>LangGraph</code> <code>FastAPI</code> <code>Vue 3</code> <code>Redis</code>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-    <img alt="" src="./assets/divider-dark.svg" width="100%">
-  </picture>
-</div>
-
-## Tech Stack
-
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <b>Languages</b><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-    </td>
-    <td valign="top" width="33%">
-      <b>AI &amp; LLM Systems</b><br/><br/>
-      <img src="https://img.shields.io/badge/Claude_API-D97706?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
-      <img src="https://img.shields.io/badge/Pydantic_AI-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic AI" />
-      <img src="https://img.shields.io/badge/OpenRouter-6366F1?style=flat-square&logoColor=white" alt="OpenRouter" />
-    </td>
-    <td valign="top" width="33%">
-      <b>Web &amp; Product</b><br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Mini_Program-07C160?style=flat-square&logo=wechat&logoColor=white" alt="WeChat Mini Program" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="33%">
-      <b>Data &amp; Backend</b><br/><br/>
-      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-    </td>
-    <td valign="top" width="33%">
-      <b>Infrastructure &amp; DevOps</b><br/><br/>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-    </td>
-    <td valign="top" width="33%">
-      <b>Platforms</b><br/><br/>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-    <img alt="" src="./assets/divider-dark.svg" width="100%">
-  </picture>
-</div>
-
-## Contribution Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LiChudikang/LiChudikang/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LiChudikang/LiChudikang/output/github-snake.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/LiChudikang/LiChudikang/output/github-snake-dark.svg" width="100%">
-  </picture>
-
   <br/>
-  <sub>Open to research collaborations, MSc discussions, and AI product work — feel free to reach out.</sub>
+  <img src="https://skillicons.dev/icons?i=py,ts,java,js,postgres,react,nextjs,vue,fastapi,nodejs&theme=dark" alt="Languages & frameworks" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=langchain,supabase,redis,sqlite,docker,kubernetes,terraform,githubactions,linux,vercel&theme=dark" alt="Data, infra & platforms" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Claude_API-0A0F1C?style=for-the-badge&logo=anthropic&logoColor=F59E0B" alt="Claude API" />
+  <img src="https://img.shields.io/badge/LangGraph-0A0F1C?style=for-the-badge&logo=langchain&logoColor=22D3EE" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Pydantic_AI-0A0F1C?style=for-the-badge&logo=pydantic&logoColor=EC4899" alt="Pydantic AI" />
+  <img src="https://img.shields.io/badge/RAGFlow-0A0F1C?style=for-the-badge&logo=databricks&logoColor=A855F7" alt="RAGFlow" />
+  <img src="https://img.shields.io/badge/Prometheus-0A0F1C?style=for-the-badge&logo=prometheus&logoColor=E6522C" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/OpenRouter-0A0F1C?style=for-the-badge&logo=openai&logoColor=34D399" alt="OpenRouter" />
 </div>
+
+<br/>
+
+<img src="./assets/section-activity.svg" alt="04 · Contribution Activity" width="100%" />
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LiChudikang/LiChudikang/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LiChudikang/LiChudikang/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/LiChudikang/LiChudikang/output/github-snake-dark.svg" width="100%" />
+  </picture>
+  <br/><br/>
+  <a href="mailto:lichudikang@gmail.com"><img src="./assets/footer.svg" alt="Thanks for stopping by — lichudikang@gmail.com" width="100%" /></a>
+</div>
+
+<!-- Assets are generated by scripts/build_assets.py — edit there, then run `python3 scripts/build_assets.py`. -->
