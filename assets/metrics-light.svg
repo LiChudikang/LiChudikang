@@ -1,0 +1,20 @@
+<svg width="880" height="104" viewBox="0 0 880 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Impact: 100K+ staff served, 5,700+ docs in production RAG, live H.OS pilot, 4 open-source repos">
+<style>.s{font-family:-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;} .m{font-family:ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace;}</style>
+<line x1="0" y1="0.5" x2="880" y2="0.5" stroke="#D1D9E0"/>
+<line x1="0" y1="103.5" x2="880" y2="103.5" stroke="#D1D9E0"/>
+<text x="2.0" y="50" font-size="28" font-weight="500" letter-spacing="-0.8" fill="#1F2328" class="s">100K+</text>
+<text x="2.0" y="72" font-size="12.5" fill="#59636E" class="s">frontline staff served</text>
+<text x="2.0" y="88" font-size="10.5" fill="#818B98" class="m">JinKun · Jin Jiang Hotels</text>
+<line x1="220.0" y1="22" x2="220.0" y2="82" stroke="#D1D9E0"/>
+<text x="244.0" y="50" font-size="28" font-weight="500" letter-spacing="-0.8" fill="#1F2328" class="s">5,700+</text>
+<text x="244.0" y="72" font-size="12.5" fill="#59636E" class="s">documents in production RAG</text>
+<text x="244.0" y="88" font-size="10.5" fill="#818B98" class="m">130+ paying users</text>
+<line x1="440.0" y1="22" x2="440.0" y2="82" stroke="#D1D9E0"/>
+<text x="464.0" y="50" font-size="28" font-weight="500" letter-spacing="-0.8" fill="#1F2328" class="s">Live</text>
+<text x="464.0" y="72" font-size="12.5" fill="#59636E" class="s">hotel operations AI pilot</text>
+<text x="464.0" y="88" font-size="10.5" fill="#818B98" class="m">H.OS · Wyndham Garden</text>
+<line x1="660.0" y1="22" x2="660.0" y2="82" stroke="#D1D9E0"/>
+<text x="684.0" y="50" font-size="28" font-weight="500" letter-spacing="-0.8" fill="#1F2328" class="s">4</text>
+<text x="684.0" y="72" font-size="12.5" fill="#59636E" class="s">open-source repositories</text>
+<text x="684.0" y="88" font-size="10.5" fill="#818B98" class="m">agents · guardrails · EDC</text>
+</svg>
