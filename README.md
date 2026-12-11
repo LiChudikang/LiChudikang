@@ -1,22 +1,26 @@
 <!-- Artwork is generated: edit scripts/build_assets.py, then run `python3 scripts/build_assets.py`. -->
 
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-mobile-dark.svg" />
   <source media="(max-width: 600px)" srcset="./assets/hero-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <img src="./assets/hero-light.svg" alt="Chudikang Li (Dico). I build AI systems for hotels. The model advises, a person decides." width="100%" />
 </picture>
+</p>
 
 I'm an AI Innovation Management Trainee at Jin Jiang Hotels and part-time CTO of Tévo Intelligence, based in Shenzhen. I graduated in computer science and engineering from CUHK-Shenzhen in 2026. The question I keep working on is when an AI system's judgement can be trusted to act on its own.
 
 ## H.OS, an AI operations system for hotels
 
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/loop-mobile-dark.svg" />
   <source media="(max-width: 600px)" srcset="./assets/loop-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="./assets/loop-dark.svg" />
   <img src="./assets/loop-light.svg" alt="The H.OS loop: sense, analyse, recommend, manager approves, execute, verify, learn, then sense again." width="100%" />
 </picture>
+</p>
 
 H.OS is in pilot at a hotel in Shenzhen, and I am its sole developer. A rules engine recommends room prices, LLM agents analyse and answer questions, and a manager approves every price. If an answer to the owner contains a number that isn't in the source data, it is thrown away. Built with Python, FastAPI, Pydantic AI and React.
 
